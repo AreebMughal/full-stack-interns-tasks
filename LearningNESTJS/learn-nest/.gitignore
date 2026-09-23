@@ -1,0 +1,40 @@
+# Dependencies
+/node_modules
+
+# Compiled output
+/dist
+/build
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Environment variables (NEVER commit these)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+/coverage
+/.nyc_output
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+/.idea
+/.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*.swo
